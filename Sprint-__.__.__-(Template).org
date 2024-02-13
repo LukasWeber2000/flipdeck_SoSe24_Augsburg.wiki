@@ -1,0 +1,45 @@
+* Themen + Zuweisung: 
+** Thema 1 -- > ” z.b Person XY”  
+-
+-
+
+** Thema 2 -- > ” z.b Person XY”  
+-
+-
+
+** Thema 3 -- > ” z.b Person XY”  
+-
+-
+
+** Thema 4 -- > ” z.b Person XY”  
+-
+-
+
+** Thema 5 -- > ” z.b Person XY”  
+-
+-
+
+** Thema 6 -- > ” z.b Person XY”  
+-
+- 
+
+** Thema 7 -- > ” z.b Person XY”  
+-
+-
+------------------------------------------------------------------------------------------------------------------------------------- 
+
+ 
+* Retrospektive Sprint: 
+
+** was war gut: 
+- 
+- 
+- 
+** was war !nicht! gut: 
+- 
+- 
+- 
+** Verbesserungsvorschläge: 
+- 
+- 
+- 
